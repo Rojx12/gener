@@ -1,0 +1,3 @@
+#!/bin/sh
+# Simplified gradle wrapper placeholder - Flutter will handle real one
+exec gradle "$@"
